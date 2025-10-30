@@ -1,0 +1,15 @@
+V:\beta\GitKonzolovka\obj\Debug\net10.0\GitKonzolovka.GeneratedMSBuildEditorConfig.editorconfig
+V:\beta\GitKonzolovka\obj\Debug\net10.0\GitKonzolovka.AssemblyInfoInputs.cache
+V:\beta\GitKonzolovka\obj\Debug\net10.0\GitKonzolovka.AssemblyInfo.cs
+V:\beta\GitKonzolovka\obj\Debug\net10.0\GitKonzolovka.csproj.CoreCompileInputs.cache
+V:\beta\GitKonzolovka\obj\Debug\net10.0\GitKonzolovka.sourcelink.json
+V:\beta\GitKonzolovka\bin\Debug\net10.0\GitKonzolovka.exe
+V:\beta\GitKonzolovka\bin\Debug\net10.0\GitKonzolovka.deps.json
+V:\beta\GitKonzolovka\bin\Debug\net10.0\GitKonzolovka.runtimeconfig.json
+V:\beta\GitKonzolovka\bin\Debug\net10.0\GitKonzolovka.dll
+V:\beta\GitKonzolovka\bin\Debug\net10.0\GitKonzolovka.pdb
+V:\beta\GitKonzolovka\obj\Debug\net10.0\GitKonzolovka.dll
+V:\beta\GitKonzolovka\obj\Debug\net10.0\refint\GitKonzolovka.dll
+V:\beta\GitKonzolovka\obj\Debug\net10.0\GitKonzolovka.pdb
+V:\beta\GitKonzolovka\obj\Debug\net10.0\GitKonzolovka.genruntimeconfig.cache
+V:\beta\GitKonzolovka\obj\Debug\net10.0\ref\GitKonzolovka.dll
